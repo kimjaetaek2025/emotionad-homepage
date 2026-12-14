@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>(주)이모션애드 | 인쇄전문 ERP·MES·쇼핑몰 솔루션</title>
+<meta name="description" content="(주)이모션애드 — 인쇄업 특화 ERP·MES·온라인 쇼핑몰 통합 솔루션. 자동견적·터잡기·실시간 공정관리로 인쇄 업무를 자동화합니다.">
+<meta name="keywords" content="이모션애드, 이모션PMS, 인쇄ERP, 인쇄MES, 인쇄쇼핑몰, 자동견적, 터잡기">
+<meta property="og:title" content="(주)이모션애드 | 인쇄전문 ERP·MES 솔루션">
+<meta property="og:description" content="견적부터 주문·공정·납품까지, 인쇄업 자동 업무 프로세스.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --ink:#0f1b2d; --ink2:#3a4659; --muted:#6b7686; --line:#e3e7ee; --bg:#ffffff; --soft:#f4f6fa;
+  --c:#00a3e0; --m:#e5007e; --y:#ffd400; --k:#0f1b2d; --brand:#1f4fd8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo .mark{display:grid;grid-template-columns:repeat(2,9px);gap:3px}
+.logo .mark i{width:9px;height:9px;border-radius:2px;display:block}
+nav ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:600;color:var(--ink2)}
+nav a:hover{color:var(--brand)}
+.menu-btn{display:none;background:none;border:0;font-size:24px;cursor:pointer}
+/* hero */
+.hero{background:linear-gradient(160deg,#0f1b2d 0%,#17305e 60%,#1f4fd8 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding:120px 24px 110px;position:relative;z-index:2}
+.cmyk-bar{display:flex;height:6px}
+.cmyk-bar i{flex:1}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.08em;color:#9fc3ff;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.2;font-weight:800;letter-spacing:-.03em;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);color:#d3def3;max-width:640px;margin-bottom:36px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:700;font-size:15px}
+.btn.primary{background:#fff;color:var(--ink)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.hero .dots{position:absolute;right:-60px;top:40px;width:520px;height:520px;opacity:.16;z-index:1;
+  background:radial-gradient(circle,#fff 1.4px,transparent 1.6px) 0 0/22px 22px;border-radius:50%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:70px;border-top:1px solid rgba(255,255,255,.18)}
+.stats div{padding:26px 0 0}
+.stats b{display:block;font-size:34px;font-weight:800;letter-spacing:-.02em}
+.stats span{font-size:14px;color:#b7c6e2}
+/* sections */
+section{padding:100px 0}
+section.alt{background:var(--soft)}
+.sec-head{margin-bottom:52px}
+.sec-head .tag{font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--brand);margin-bottom:10px;display:block}
+.sec-head h2{font-size:clamp(26px,3.2vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.3}
+.sec-head p{color:var(--muted);margin-top:14px;max-width:720px;font-size:17px}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px}
+.card h3{font-size:19px;font-weight:800;margin:14px 0 8px;letter-spacing:-.02em}
+.card p{color:var(--ink2);font-size:15px}
+.ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff}
+/* overview */
+.overview{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.overview p{font-size:17px;color:var(--ink2);margin-bottom:16px}
+table.info{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+table.info th,table.info td{padding:15px 20px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.info th{width:130px;background:#fafbfd;color:var(--muted);font-weight:600}
+table.info tr:last-child th,table.info tr:last-child td{border-bottom:0}
+/* flow */
+.flow{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
+.flow .step{flex:1;min-width:150px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 18px;position:relative}
+.flow .step b{display:block;font-size:13px;color:var(--brand);margin-bottom:6px;font-weight:800}
+.flow .step strong{font-size:17px;display:block;margin-bottom:6px}
+.flow .step span{font-size:14px;color:var(--muted)}
+.flow .arrow{display:flex;align-items:center;color:#a7b0bf;font-size:22px}
+/* lists */
+ul.check{list-style:none;display:grid;gap:10px}
+ul.check li{padding-left:26px;position:relative;color:var(--ink2);font-size:15px}
+ul.check li:before{content:"";position:absolute;left:0;top:8px;width:14px;height:8px;border-left:2.5px solid var(--brand);border-bottom:2.5px solid var(--brand);transform:rotate(-45deg)}
+/* timeline */
+.timeline{position:relative;padding-left:28px;border-left:2px solid var(--line)}
+.timeline .it{position:relative;padding:0 0 26px}
+.timeline .it:before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline .y{font-weight:800;color:var(--brand);font-size:15px}
+.timeline .t{font-size:16px;color:var(--ink)}
+.badges{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.badge{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.badge b{display:block;font-size:16px;margin-bottom:4px}
+.badge span{font-size:14px;color:var(--muted)}
+/* clients */
+.clients{display:flex;flex-wrap:wrap;gap:12px}
+.clients span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:var(--ink2)}
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .sec-head .tag{color:#9fc3ff}
+.contact .sec-head p{color:#b7c6e2}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.contact .box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:28px}
+.contact .box small{display:block;color:#9fb0cc;font-size:13px;font-weight:700;letter-spacing:.06em;margin-bottom:8px}
+.contact .box a,.contact .box div{font-size:18px;font-weight:700}
+footer{background:#0a1322;color:#8492a8;font-size:13px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* responsive */
+@media (max-width:960px){
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .overview{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .flow .arrow{display:none}
+}
+@media (max-width:720px){
+  nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px 24px}
+  nav li a{display:block;padding:12px 0}
+  .menu-btn{display:block}
+  .g3,.g4,.g2,.badges{grid-template-columns:1fr}
+  section{padding:72px 0}
+  .hero .wrap{padding:84px 24px 70px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="이모션애드 홈">
+      <span class="mark"><i style="background:var(--c)"></i><i style="background:var(--m)"></i><i style="background:var(--y)"></i><i style="background:var(--k)"></i></span>
+      EMOTION AD
+    </a>
+    <button class="menu-btn" aria-label="메뉴" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <ul>
+        <li><a href="#about">회사소개</a></li>
+        <li><a href="#solution">솔루션</a></li>
+        <li><a href="#mall">인쇄 쇼핑몰</a></li>
+        <li><a href="#clients">사용 업체</a></li>
+        <li><a href="#contact">문의</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="cmyk-bar" id="top"><i style="background:var(--c)"></i><i style="background:var(--m)"></i><i style="background:var(--y)"></i><i style="background:var(--k)"></i></div>
+
+<section class="hero" style="padding:0">
+  <div class="dots"></div>
+  <div class="wrap">
+    <span class="eyebrow">PRINTING ERP · MES · ONLINE MALL</span>
+    <h1>견적부터 납품까지,<br><em>인쇄 공정을 자동으로</em> 연결합니다</h1>
+    <p class="lead">(주)이모션애드는 인쇄업에 특화된 ERP·MES와 온라인 쇼핑몰을 하나로 묶어, 자동견적·터잡기·실시간 공정관리로 인쇄 업무를 자동화합니다.</p>
+    <div class="btns">
+      <a href="#contact" class="btn primary">도입 상담 문의</a>
+      <a href="#solution" class="btn ghost">솔루션 살펴보기</a>
+    </div>
+    <div class="stats">
+      <div><b>13곳</b><span>현재 사용 중인 업체</span></div>
+      <div><b>3-in-1</b><span>쇼핑몰·ERP·MES 통합</span></div>
+      <div><b>즉시</b><span>제작물 자동견적</span></div>
+      <div><b>실시간</b><span>공정·협력업체 관리</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 회사소개 -->
+<section id="about">
+  <div class="wrap overview">
+    <div>
+      <div class="sec-head" style="margin-bottom:28px">
+        <span class="tag">ABOUT US</span>
+        <h2>인쇄 주문부터 납품까지<br>한 번에 연결하는 회사</h2>
+      </div>
+      <p>이모션애드는 수작업 위주의 인쇄 업무를 견적 → 주문 → 공정 → 납품까지 이어지는 자동 업무 프로세스로 바꿉니다. 인쇄업체는 자기 이름의 쇼핑몰로 온라인 주문을 받고, 그 주문은 이모션PMS(ERP·MES)로 바로 들어갑니다.</p>
+      <p>고객이 기본 정보만 입력하면 견적이 즉시 계산되고, 주문은 공정별·협력업체별·기계별 작업지시서로 자동 분개됩니다. 진행 현황과 정산은 협력업체와 실시간으로 공유되어 납기는 빨라지고 원가는 줄어듭니다.</p>
+    </div>
+    <table class="info" aria-label="회사 개요">
+      <tr><th>회사명</th><td>(주)이모션애드</td></tr>
+      <tr><th>대표이사</th><td>김재택</td></tr>
+      <tr><th>사업자등록번호</th><td>184-86-02921</td></tr>
+      <tr><th>통신판매업</th><td>제 2022-서울중구-1813 호</td></tr>
+      <tr><th>주요 서비스</th><td>이모션PMS(인쇄 ERP·MES), 인쇄 쇼핑몰, 인쇄 제작</td></tr>
+      <tr><th>주소</th><td>(04558) 서울 중구 퇴계로 217, 1557호</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 솔루션 -->
+<section id="solution" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">SOLUTION</span>
+      <h2>인쇄전문 ERP·MES — 자동 업무 프로세스</h2>
+      <p>이모션PMS의 자동 업무 프로세스로 인쇄업체의 견적·주문·공정을 하나로 이어 납기는 빠르게, 원가는 낮춥니다.</p>
+    </div>
+
+    <div class="flow" style="margin-bottom:48px">
+      <div class="step"><b>STEP 1</b><strong>견적·주문</strong><span>쇼핑몰·폐쇄몰·MES에서 주문 데이터 입력</span></div>
+      <div class="arrow">›</div>
+      <div class="step"><b>STEP 2</b><strong>공정 세분화</strong><span>주문을 업종별·공정별로 자동 분개</span></div>
+      <div class="arrow">›</div>
+      <div class="step"><b>STEP 3</b><strong>터잡기</strong><span>국전지·4×6전지 배치를 자동 계산</span></div>
+      <div class="arrow">›</div>
+      <div class="step"><b>STEP 4</b><strong>기계·스케줄</strong><span>협력업체·기계 선정과 일정 배정</span></div>
+      <div class="arrow">›</div>
+      <div class="step"><b>STEP 5</b><strong>작업지시·진행</strong><span>작업지시서 자동 생성, 실시간 공정관리</span></div>
+    </div>
+
+    <div class="grid g3">
+      <div class="card">
+        <div class="ico" style="background:var(--c)">₩</div>
+        <h3>자동견적</h3>
+        <p>제작물 종류와 상관없이 기본 정보만 입력하면 금액을 즉시 계산합니다. 같은 조건이면 언제나 같은 견적이 나와 고객 신뢰가 높아집니다.</p>
+      </div>
+      <div class="card">
+        <div class="ico" style="background:var(--m)">▦</div>
+        <h3>인쇄 자동화 엔진(터잡기)</h3>
+        <p>전지 한 장에 인쇄물이 몇 개, 어떻게 배치되는지를 자동으로 계산합니다. 인쇄 현장에서 검증된 터잡기 기술입니다.</p>
+      </div>
+      <div class="card">
+        <div class="ico" style="background:#c9a800">⚙</div>
+        <h3>실시간 공정관리</h3>
+        <p>공정별·협력업체별로 작업을 나누고 작업지시서를 자동 생성합니다. 출력·인쇄·제본·후가공 진행 상황을 한 화면에서 확인합니다.</p>
+      </div>
+      <div class="card">
+        <div class="ico" style="background:var(--k)">⇄</div>
+        <h3>협력업체 발주·정산</h3>
+        <p>하청업체 발주 내역, 진행 상태, 수금·미수금, 재고를 양방향으로 실시간 공유합니다.</p>
+      </div>
+      <div class="card">
+        <div class="ico" style="background:var(--brand)">API</div>
+        <h3>Open API 연동</h3>
+        <p>쇼핑몰, 폐쇄몰, 기존 시스템과 연동하는 자동견적·주문 처리 Open API를 제공합니다.</p>
+      </div>
+      <div class="card">
+        <div class="ico" style="background:#13a36b">AI</div>
+        <h3>데이터 기반 지능화</h3>
+        <p>공정 분개 과정에서 쌓이는 180여 개 항목을 분석해 견적·주문·공정 자동화를 계속 고도화합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 쇼핑몰 -->
+<section id="mall">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">PRINT MALL</span>
+      <h2>ERP와 바로 연결되는 인쇄 전문 쇼핑몰</h2>
+      <p>단독 구축보다 훨씬 적은 비용으로, 업체에 맞춘 인쇄 쇼핑몰을 분양받아 바로 온라인 주문을 받을 수 있습니다.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3 style="margin-top:0">주문 가능한 제작물</h3>
+        <ul class="check" style="margin-top:14px">
+          <li>옵셋(독판) — 카다록·브로셔, 책자, 리플렛, 포스터, 독판전단</li>
+          <li>옵셋(합판) — 명함, 합판전단, 안내장·상품권·초대장</li>
+          <li>마스터인쇄 — NCR지, 테이블세팅지, 안내장</li>
+          <li>디지털인쇄 — 책자, 포스터, 리플렛, 카다록</li>
+          <li>봉투·쇼핑백·스티커</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">도입 효과</h3>
+        <ul class="check" style="margin-top:14px">
+          <li>오프라인 영업의 한계를 넘어 온라인으로 고객 유입</li>
+          <li>원자재 기반 단가 계산으로 간단하고 정확한 가격 체계</li>
+          <li>별사이즈도 판형이 정확히 계산됨</li>
+          <li>업체별 카테고리 선택과 커스터마이징 가능</li>
+          <li>주문이 ERP·MES로 바로 들어가 이중 입력이 없음</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 사용 업체 -->
+<section id="clients" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">CLIENTS</span>
+      <h2>현재 사용 중인 업체</h2>
+      <p>인쇄·출판·패키지 분야의 아래 업체들이 이모션애드 쇼핑몰과 이모션PMS를 사용하고 있습니다.</p>
+    </div>
+    <div class="clients">
+      <span>(주)보림에스앤피</span><span>(주)성광종합인쇄</span><span>원일씨엔피</span><span>마이북365</span>
+      <span>파일투프린트</span><span>인쇄하는 사람들</span><span>으뜸피앤디(주)</span><span>일연그래픽</span>
+      <span>(주)마이컴피앤씨</span><span>주식회사 엔투디</span><span>주식회사 인쇄창</span><span>구영시스템</span><span>이스테크</span>
+    </div>
+  </div>
+</section>
+
+<!-- 문의 -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">CONTACT</span>
+      <h2>도입 상담 문의</h2>
+      <p>인쇄 ERP·MES 도입, 인쇄 쇼핑몰 구축, 인쇄 제작 관련 문의를 남겨 주세요.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="box"><small>TEL</small><a href="tel:01027308944">010-2730-8944</a><div style="font-size:14px;font-weight:500;color:#9fb0cc;margin-top:6px">대표 1670-6445 · FAX 02-2268-9481</div></div>
+      <div class="box"><small>E-MAIL</small><a href="mailto:emotionad@naver.com">emotionad@naver.com</a><div style="font-size:14px;font-weight:500;color:#9fb0cc;margin-top:6px">쇼핑몰 <a href="https://www.emotionad.com" target="_blank" style="font-size:14px;color:#9fc3ff">www.emotionad.com</a></div></div>
+      <div class="box"><small>ADDRESS</small><div style="font-size:16px">(04558) 서울 중구 퇴계로 217,<br>1557호</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>(주)이모션애드 · 대표이사 김재택 · 사업자등록번호 184-86-02921 · 통신판매업 제 2022-서울중구-1813 호<br>서울 중구 퇴계로 217, 1557호 · TEL 010-2730-8944 · emotionad@naver.com</div>
+    <div>© <span id="yr">2026</span> EMOTION AD. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+</body>
+</html>
